@@ -16,8 +16,8 @@ takes the finished picture of each window and hands it to
 [DSX](https://github.com/thisisthepy/desktop-subsystem-for-everything), which shows one window of the guest as one window of the
 computer. Clicks and keys come back the same way.
 
-[GalapagOS](https://github.com/OpenGalapagOS/GalapagOS) is where the parts are put together and the
-version of each is pinned.
+The parts are put together, and the version of each is pinned, in a repository of GalapagOS that is not
+public yet.
 
 ## Status
 
