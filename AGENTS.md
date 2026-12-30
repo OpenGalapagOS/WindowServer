@@ -20,9 +20,9 @@ pull request.
 ## What to know before a change
 
 - Stage G6. O-FR-11 is the requirement, with O-FR-12 for the way input takes.
-- **No code of Darling's.** The files of AppKit's fork that talk to a window system (`CGS*` in its
-  `CoreGraphics/`) are mostly GPL-3.0, whatever its `LICENSE` says. They are what SkyLight takes the place
-  of, so do not copy or translate them.
+- **No code of Darling's.** Of the files of AppKit's fork that talk to a window system (`CGS*` in its
+  `CoreGraphics/`), half are GPL-3.0 whatever its `LICENSE` says, and the ones for windows and
+  connections are among them. SkyLight takes their place, so do not copy or translate them.
 - **The messages between SkyLight and the server stay in this repository.** What others may call is a C
   interface with a list of its names.
 - **No call to an operating system outside the guest.** The other end of the contract is DSX's.
