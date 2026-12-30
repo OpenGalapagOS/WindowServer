@@ -13,7 +13,8 @@
 다 그린 그림을 받아 [DSX](https://github.com/thisisthepy/desktop-subsystem-for-everything)에 넘기고, DSX는 게스트의
 창 하나를 컴퓨터의 창 하나로 보입니다. 클릭과 글쇠는 같은 길로 돌아옵니다.
 
-부분들을 합치고 저마다의 판을 고정하는 GalapagOS의 레포는 아직 공개하지 않았습니다.
+[GalapagOS](https://github.com/OpenGalapagOS/GalapagOS)는 부분들을 합치고 저마다의 판을 고정하는
+레포입니다.
 
 ## 상태
 
